@@ -1,79 +1,44 @@
 {
-  "updatedAt": "2026-11-29T16:01:52.141Z",
+  "updatedAt": "2026-11-30T19:59:11.184Z",
   "videos": [
     {
-      "videoId": "hfTp_vLKLSI",
-      "title": "DECEMBER MONTHLY RESET | goal setting, winter mood board, planner set up &amp; habit tracker",
-      "channelTitle": "Rebekah Joy",
-      "channelId": "UCEYKSLqhk9HsOd68T2jKbbQ",
-      "publishedAt": "2026-11-29T15:01:04Z",
-      "description": "Welcome to the last monthly reset of the year!! Let's prepare for the final month of the year and get ready to finish 2026 feeling ...",
-      "thumbnail": "https://i.ytimg.com/vi/hfTp_vLKLSI/hqdefault.jpg",
+      "videoId": "kYL2qWs7STE",
+      "title": "Ele esperou 40 anos para conhecer o mar, mas o coração parou um dia antes... 💔🌊",
+      "channelTitle": "HISTÓRIA QUE MARCAM ",
+      "channelId": "UCnDoRLz9m4yYKdqyCLCBxOQ",
+      "publishedAt": "2026-11-30T18:00:31Z",
+      "description": "desenvolvimentopessoal #reflexão #deustemumapalavrapravoce.",
+      "thumbnail": "https://i.ytimg.com/vi/kYL2qWs7STE/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 870,
-      "viewCount": 156,
-      "viewCountDisplay": "156",
-      "subscriberCountDisplay": "37.7K"
-    },
-    {
-      "videoId": "ok9Uidxn0aQ",
-      "title": "Always Personal Development &amp;  motivational :::Live,Live",
-      "channelTitle": "Wonder Tips",
-      "channelId": "UCXeWscST9lAMs60sMncQgJg",
-      "publishedAt": "2026-11-29T13:52:45Z",
-      "description": "Welcome to Wondertips – Official Channel of VK Chaudhry Feeling stuck, stressed, low on confidence, or trapped in overthinking?",
-      "thumbnail": "https://i.ytimg.com/vi/ok9Uidxn0aQ/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "durationSeconds": 2445,
-      "viewCount": 796,
-      "viewCountDisplay": "796",
-      "subscriberCountDisplay": "3.3K"
+      "durationSeconds": 110,
+      "viewCount": 909,
+      "viewCountDisplay": "909",
+      "subscriberCountDisplay": "8.3K"
     }
   ],
   "trending": {
     "topViewed": [
       {
-        "videoId": "ok9Uidxn0aQ",
-        "title": "Always Personal Development &amp;  motivational :::Live,Live",
-        "channelTitle": "Wonder Tips",
-        "channelId": "UCXeWscST9lAMs60sMncQgJg",
-        "publishedAt": "2026-11-29T13:52:45Z",
-        "description": "Welcome to Wondertips – Official Channel of VK Chaudhry Feeling stuck, stressed, low on confidence, or trapped in overthinking?",
-        "thumbnail": "https://i.ytimg.com/vi/ok9Uidxn0aQ/hqdefault.jpg",
+        "videoId": "kYL2qWs7STE",
+        "title": "Ele esperou 40 anos para conhecer o mar, mas o coração parou um dia antes... 💔🌊",
+        "channelTitle": "HISTÓRIA QUE MARCAM ",
+        "channelId": "UCnDoRLz9m4yYKdqyCLCBxOQ",
+        "publishedAt": "2026-11-30T18:00:31Z",
+        "description": "desenvolvimentopessoal #reflexão #deustemumapalavrapravoce.",
+        "thumbnail": "https://i.ytimg.com/vi/kYL2qWs7STE/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 2445,
-        "viewCount": 796,
-        "viewCountDisplay": "796",
-        "subscriberCountDisplay": "3.3K"
-      },
-      {
-        "videoId": "hfTp_vLKLSI",
-        "title": "DECEMBER MONTHLY RESET | goal setting, winter mood board, planner set up &amp; habit tracker",
-        "channelTitle": "Rebekah Joy",
-        "channelId": "UCEYKSLqhk9HsOd68T2jKbbQ",
-        "publishedAt": "2026-11-29T15:01:04Z",
-        "description": "Welcome to the last monthly reset of the year!! Let's prepare for the final month of the year and get ready to finish 2026 feeling ...",
-        "thumbnail": "https://i.ytimg.com/vi/hfTp_vLKLSI/hqdefault.jpg",
-        "liveBroadcastContent": "none",
-        "durationSeconds": 870,
-        "viewCount": 156,
-        "viewCountDisplay": "156",
-        "subscriberCountDisplay": "37.7K"
+        "durationSeconds": 110,
+        "viewCount": 909,
+        "viewCountDisplay": "909",
+        "subscriberCountDisplay": "8.3K"
       }
     ],
     "topChannels": [
       {
-        "channelId": "UCEYKSLqhk9HsOd68T2jKbbQ",
-        "channelTitle": "Rebekah Joy",
-        "subscriberCount": 37700,
-        "subscriberCountDisplay": "37.7K",
-        "videosInFeed": 1
-      },
-      {
-        "channelId": "UCXeWscST9lAMs60sMncQgJg",
-        "channelTitle": "Wonder Tips",
-        "subscriberCount": 3310,
-        "subscriberCountDisplay": "3.3K",
+        "channelId": "UCnDoRLz9m4yYKdqyCLCBxOQ",
+        "channelTitle": "HISTÓRIA QUE MARCAM ",
+        "subscriberCount": 8320,
+        "subscriberCountDisplay": "8.3K",
         "videosInFeed": 1
       }
     ]
