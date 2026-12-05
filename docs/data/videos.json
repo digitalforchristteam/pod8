@@ -1,114 +1,44 @@
 {
-  "updatedAt": "2026-12-04T15:41:56.793Z",
+  "updatedAt": "2026-12-05T16:08:10.549Z",
   "videos": [
     {
-      "videoId": "QBcx9Zemeek",
-      "title": "Self-Improving AI Agents Explained | Stanford Online Q&amp;A with Aakanksha Chowdhery",
-      "channelTitle": "Stanford Online",
-      "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
-      "publishedAt": "2026-12-04T15:00:34Z",
-      "description": "Explore Stanford Online's Agentic AI course: https://stanford.io/4zZCtmG What turns an AI agent from a tool that repeats its ...",
-      "thumbnail": "https://i.ytimg.com/vi/QBcx9Zemeek/hqdefault.jpg",
+      "videoId": "FUQ0Stp0M9A",
+      "title": "REALISTIC PRODUCTIVE MORNING ROUTINE as a 19 year old 💌 habit building, light cleaning, groceries",
+      "channelTitle": "Mariae Cassandra",
+      "channelId": "UCPBzXDMFwffcNe6GvYUiARw",
+      "publishedAt": "2026-12-05T15:59:22Z",
+      "description": "HAPPY VLOGMAS DAY 5! today i really tried having the most realistic productive morning routine i could on a weekend.. which is ...",
+      "thumbnail": "https://i.ytimg.com/vi/FUQ0Stp0M9A/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 2092,
-      "viewCount": 179,
-      "viewCountDisplay": "179",
-      "subscriberCountDisplay": "1.4M"
-    },
-    {
-      "videoId": "0wYWhe3WsSU",
-      "title": "Time Management Tips That Actually Work | How to Plan Your Day",
-      "channelTitle": "Full Course",
-      "channelId": "UCqLYJkKUl5WqdlsoU_5Q9IQ",
-      "publishedAt": "2026-12-04T15:00:27Z",
-      "description": "Stay Connected: Subscribe Now & Start Your Web Development Journey Today!",
-      "thumbnail": "https://i.ytimg.com/vi/0wYWhe3WsSU/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "durationSeconds": 4635,
-      "viewCount": 3,
-      "viewCountDisplay": "3",
-      "subscriberCountDisplay": "164.0K"
-    },
-    {
-      "videoId": "HuI1GbwePsE",
-      "title": "Personal Development ምንድነው? | በጥልቀት የማሰብ ጥበብ Motivation Ethiopia ",
-      "channelTitle": "𝗔𝗱𝗱𝗶𝘀 𝗠𝗲𝗻𝗴𝗲𝗱 አዲስ መንገድ",
-      "channelId": "UCnaHvTuheLZ48vGEjvIBtdQ",
-      "publishedAt": "2026-12-04T15:00:24Z",
-      "description": "\"መነቃቃት ሳይሆን Basic እና Quality Education ያስፈልገናል!\" ⚖️ ​In this thought-provoking Amharic video, we ...",
-      "thumbnail": "https://i.ytimg.com/vi/HuI1GbwePsE/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "durationSeconds": 820,
-      "viewCount": 12,
-      "viewCountDisplay": "12",
-      "subscriberCountDisplay": "12.7K"
+      "durationSeconds": 574,
+      "viewCount": 0,
+      "viewCountDisplay": "0",
+      "subscriberCountDisplay": "5.0K"
     }
   ],
   "trending": {
     "topViewed": [
       {
-        "videoId": "QBcx9Zemeek",
-        "title": "Self-Improving AI Agents Explained | Stanford Online Q&amp;A with Aakanksha Chowdhery",
-        "channelTitle": "Stanford Online",
-        "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
-        "publishedAt": "2026-12-04T15:00:34Z",
-        "description": "Explore Stanford Online's Agentic AI course: https://stanford.io/4zZCtmG What turns an AI agent from a tool that repeats its ...",
-        "thumbnail": "https://i.ytimg.com/vi/QBcx9Zemeek/hqdefault.jpg",
+        "videoId": "FUQ0Stp0M9A",
+        "title": "REALISTIC PRODUCTIVE MORNING ROUTINE as a 19 year old 💌 habit building, light cleaning, groceries",
+        "channelTitle": "Mariae Cassandra",
+        "channelId": "UCPBzXDMFwffcNe6GvYUiARw",
+        "publishedAt": "2026-12-05T15:59:22Z",
+        "description": "HAPPY VLOGMAS DAY 5! today i really tried having the most realistic productive morning routine i could on a weekend.. which is ...",
+        "thumbnail": "https://i.ytimg.com/vi/FUQ0Stp0M9A/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 2092,
-        "viewCount": 179,
-        "viewCountDisplay": "179",
-        "subscriberCountDisplay": "1.4M"
-      },
-      {
-        "videoId": "HuI1GbwePsE",
-        "title": "Personal Development ምንድነው? | በጥልቀት የማሰብ ጥበብ Motivation Ethiopia ",
-        "channelTitle": "𝗔𝗱𝗱𝗶𝘀 𝗠𝗲𝗻𝗴𝗲𝗱 አዲስ መንገድ",
-        "channelId": "UCnaHvTuheLZ48vGEjvIBtdQ",
-        "publishedAt": "2026-12-04T15:00:24Z",
-        "description": "\"መነቃቃት ሳይሆን Basic እና Quality Education ያስፈልገናል!\" ⚖️ ​In this thought-provoking Amharic video, we ...",
-        "thumbnail": "https://i.ytimg.com/vi/HuI1GbwePsE/hqdefault.jpg",
-        "liveBroadcastContent": "none",
-        "durationSeconds": 820,
-        "viewCount": 12,
-        "viewCountDisplay": "12",
-        "subscriberCountDisplay": "12.7K"
-      },
-      {
-        "videoId": "0wYWhe3WsSU",
-        "title": "Time Management Tips That Actually Work | How to Plan Your Day",
-        "channelTitle": "Full Course",
-        "channelId": "UCqLYJkKUl5WqdlsoU_5Q9IQ",
-        "publishedAt": "2026-12-04T15:00:27Z",
-        "description": "Stay Connected: Subscribe Now & Start Your Web Development Journey Today!",
-        "thumbnail": "https://i.ytimg.com/vi/0wYWhe3WsSU/hqdefault.jpg",
-        "liveBroadcastContent": "none",
-        "durationSeconds": 4635,
-        "viewCount": 3,
-        "viewCountDisplay": "3",
-        "subscriberCountDisplay": "164.0K"
+        "durationSeconds": 574,
+        "viewCount": 0,
+        "viewCountDisplay": "0",
+        "subscriberCountDisplay": "5.0K"
       }
     ],
     "topChannels": [
       {
-        "channelId": "UCBa5G_ESCn8Yd4vw5U-gIcg",
-        "channelTitle": "Stanford Online",
-        "subscriberCount": 1370000,
-        "subscriberCountDisplay": "1.4M",
-        "videosInFeed": 1
-      },
-      {
-        "channelId": "UCqLYJkKUl5WqdlsoU_5Q9IQ",
-        "channelTitle": "Full Course",
-        "subscriberCount": 164000,
-        "subscriberCountDisplay": "164.0K",
-        "videosInFeed": 1
-      },
-      {
-        "channelId": "UCnaHvTuheLZ48vGEjvIBtdQ",
-        "channelTitle": "𝗔𝗱𝗱𝗶𝘀 𝗠𝗲𝗻𝗴𝗲𝗱 አዲስ መንገድ",
-        "subscriberCount": 12700,
-        "subscriberCountDisplay": "12.7K",
+        "channelId": "UCPBzXDMFwffcNe6GvYUiARw",
+        "channelTitle": "Mariae Cassandra",
+        "subscriberCount": 5010,
+        "subscriberCountDisplay": "5.0K",
         "videosInFeed": 1
       }
     ]
