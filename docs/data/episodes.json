@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-05T15:15:23.268Z",
+  "updatedAt": "2026-12-06T15:17:34.689Z",
   "episodes": [
+    {
+      "show": "Self Improvement Daily",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d0/5c/3e/d05c3e9c-e9a2-69fc-fe68-c3a5f82a71b5/mza_2923601034777639366.jpg/600x600bb.jpg",
+      "title": "SISD #89 - The Godfather Of Following Through with Dr. Steve Levinson",
+      "link": "https://podcasters.spotify.com/pod/show/self-improvement-daily/episodes/SISD-89---The-Godfather-Of-Following-Through-with-Dr--Steve-Levinson-e3tl8ln",
+      "audioUrl": "https://anchor.fm/s/471bee4/podcast/play/130769015/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd4bd4d41-e0e2-caf5-c9cd-91bcf9f299c1.mp3",
+      "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "description": "I got to interview a legend, a man whose work is a primary influence on mine, and whose torch I am grateful to carry. \nDr. Steve Levinson is the original \"follow through guy\" and we had an amazing conversation about all things doing what you say you're going to do.\nYou can grab a copy of Steve's boo",
+      "duration": "00:46:04"
+    },
+    {
+      "show": "Growth Mindset Psychology: The Science of Self-Improvement",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/cb/2b/55cb2b32-1d7e-8231-1a09-b8bcac6a90e2/mza_11101309328025720899.png/600x600bb.jpg",
+      "title": "The Only Three Things a Morning Routine Actually Needs",
+      "link": null,
+      "audioUrl": "https://mgln.ai/e/35/pfx.vpixl.com/k7b9t/op3.dev/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR1282425947.mp3",
+      "pubDate": "Sun, 06 Dec 2026 04:00:00 -0000",
+      "description": "Not excited by a 5am alarm and a giant todo list before your real day of things to do starts... Me neither.\n\nSo why do wellness guru promise the secret to our best lives is by waking us up early to be even busier? \n\nI present a realistic morning routine, and it might just have unrealistic results.\n\n",
+      "duration": "845"
+    },
+    {
+      "show": "Grow Yourself: Personal Development School of Growth",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/e8/f5/2c/e8f52c63-abc2-9db7-07ae-cafc124e11e1/mza_15391310977773510305.jpg/600x600bb.jpg",
+      "title": "How to Rewrite the Story You Tell Yourself | Antonio Michael Downing",
+      "link": "https://podcasters.spotify.com/pod/show/kevin-mcnulty/episodes/How-to-Rewrite-the-Story-You-Tell-Yourself--Antonio-Michael-Downing-e3tkcm6",
+      "audioUrl": "https://anchor.fm/s/695c954/podcast/play/130740358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F46cd8ada-107c-9364-b0e4-de1925c27a21.mp3",
+      "pubDate": "Sat, 05 Dec 2026 15:41:20 GMT",
+      "description": "How to Rewrite the Story You Tell Yourself and change the way you see your past, your mindset, and your future. Discover how rewriting limiting beliefs can unlock personal growth and self-belief.For years, Antonio Michael Downing believed he had let his high school basketball team down. While writin",
+      "duration": "01:03:58"
+    },
     {
       "show": "The Habit Thrive Podcast ~ Self Care Habits, Mindfulness & Wellness Routines for Women 50 & Beyond",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/c2/7c/41/c27c41b8-a016-fd56-8d58-5c8697710480/mza_10090540540360814706.jpg/600x600bb.jpg",
@@ -20,16 +50,6 @@
       "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
       "description": "This Week's Episodes:\n- Levels Of Consciousness Like Lifting Weights \n- Talking About It Vs Being About It \n- Curiosity With Outcomes \n- Today’s Hack For High Performance\n - My Biggest Limiting Belief Uprooted\n\n\nNew To The Podcast? If so then you need to check out the 7 Fundamentals Of Self Improvem",
       "duration": "00:03:20"
-    },
-    {
-      "show": "Motivational Speech",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/a9/18/c6a91876-cb46-8f38-ff1a-744cb6c41fc1/mza_14661797773983641062.jpeg/600x600bb.jpg",
-      "title": "The Real Reason You're Miserable and How to Fix It Today",
-      "link": null,
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ASAHO2529053898.mp3",
-      "pubDate": "Sat, 05 Dec 2026 04:00:00 -0000",
-      "description": "The Real Reason You're Miserable and How to Fix It Today is a powerful exploration into the deep-rooted causes of unhappiness, guided by the insights of Jordan Peterson. In this motivational speech, you will uncover the profound truths that often lead to feelings of despair and learn practical strat",
-      "duration": "815"
     },
     {
       "show": "The Mindset Shift Podcast",
@@ -94,22 +114,12 @@
     {
       "show": "Growth Mindset Psychology: The Science of Self-Improvement",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/cb/2b/55cb2b32-1d7e-8231-1a09-b8bcac6a90e2/mza_11101309328025720899.png/600x600bb.jpg",
-      "title": "How to Get People to Think Your Idea Is Their Idea - w/ Oren Klaff",
+      "title": "A Masterclass in Persuasion, Negotiation and Sales with Oren Klaff",
       "link": null,
       "audioUrl": "https://mgln.ai/e/35/pfx.vpixl.com/k7b9t/op3.dev/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR9216611230.mp3",
       "pubDate": "Fri, 04 Dec 2026 04:00:00 -0000",
-      "description": "The Psychology of Persuasion, Status and High-Stakes Sales\n\n\n\nMost of us believe influence means more effort: more charm, more rapport, more explaining. Oren Klaff tells a different story. After losing his software company, he spent years studying high-stakes moments where there's one chance and a c",
+      "description": "Most of us believe influence means more effort, more charm, more explaining. Oren Klaff has a few other ideas.\n\nAfter losing his software company, he spent years studying high-stakes moments where there's one chance to get to a yes. He found the psychology of persuasion often shows the person who ne",
       "duration": "2851"
-    },
-    {
-      "show": "Motivational Speech",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/a9/18/c6a91876-cb46-8f38-ff1a-744cb6c41fc1/mza_14661797773983641062.jpeg/600x600bb.jpg",
-      "title": "The Quantum Leap Mindset Manifesto: Unlock Your Full Potential Today!",
-      "link": null,
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ASAHO2207109598.mp3",
-      "pubDate": "Fri, 04 Dec 2026 04:00:00 -0000",
-      "description": "The Quantum Leap Mindset Manifesto is your gateway to unlocking your full potential! In this motivational speech, we delve into powerful strategies that challenge your current thinking and propel you toward extraordinary success. Discover how to shift your mindset, overcome self-limiting beliefs, an",
-      "duration": "1564"
     },
     {
       "show": "High Performance Mindset | Learn from World-Class Leaders, Consultants, Athletes & Coaches about Mindset",
@@ -130,6 +140,16 @@
       "pubDate": "Thu, 03 Dec 2026 16:00:02 +0000",
       "description": "Motivation Focus Welcome to Motivation Focus, the podcast where every episode is a step closer to unlocking the power of motivation, resilience, and success. Here, we dive into the essentials of building a strong mindset, nurturing personal growth, and harnessing the power of transformation to achie",
       "duration": "2027"
+    },
+    {
+      "show": "AI for Working Moms - AI Tips, Mom Productivity, Work-Life Harmony, Working Mom Burnout",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a7/1d/d6/a71dd6ba-59d9-e989-0de6-38936059027d/mza_4228160071727205284.png/600x600bb.jpg",
+      "title": "79 | Why Your Power Bill Might Be Paying for AI",
+      "link": "https://aiforworkingmoms.captivate.fm",
+      "audioUrl": "https://op3.dev/e/episodes.captivate.fm/episode/cc52a720-f8ed-4939-bba0-90366f2ad7fa.mp3",
+      "pubDate": "Thu, 03 Dec 2026 06:00:00 -0500",
+      "description": "Electric bills are climbing, and AI data centers are part of the reason. Lakesha explains how big the demand is, the fight over who pays for new grid equipment, and three realistic things a busy mom can do about it. This episode is education, not financial advice.\nIn this episode\n\n⚡ How much power A",
+      "duration": "08:47"
     },
     {
       "show": "Dear Chelsea",
@@ -180,16 +200,6 @@
       "pubDate": "Thu, 03 Dec 2026 05:00:00 -0000",
       "description": "Thank you to our lovely sponsors:\n\n*⁠Weight Watchers⁠: Join Weight Watchers Core Plus today for weight loss support that fits into your life. Go to ⁠https://weightwatchers.com/GODDESS⁠\n\n*⁠⁠⁠FABLETICS⁠⁠⁠: Shop now at Fabletics dot com slash HABITS to get 70–80% off everything when you sign up as a ne",
       "duration": "902"
-    },
-    {
-      "show": "Motivational Speech",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/a9/18/c6a91876-cb46-8f38-ff1a-744cb6c41fc1/mza_14661797773983641062.jpeg/600x600bb.jpg",
-      "title": "The People You Keep Close Will Make or Break You – David Goggins Reveals All",
-      "link": null,
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ASAHO9350274707.mp3",
-      "pubDate": "Thu, 03 Dec 2026 04:00:00 -0000",
-      "description": "The People You Keep Close Will Make or Break You is a powerful motivational speech by David Goggins that challenges you to evaluate the influences in your life. In this eye-opening episode, Goggins shares personal stories and transformative insights about the impact of your close relationships on yo",
-      "duration": "683"
     },
     {
       "show": "MINDSET MAGIC & MANIFESTATION Podcast",
@@ -272,16 +282,6 @@
       "duration": "00:11:44"
     },
     {
-      "show": "Motivational Speech",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/a9/18/c6a91876-cb46-8f38-ff1a-744cb6c41fc1/mza_14661797773983641062.jpeg/600x600bb.jpg",
-      "title": "The One Habit That Changes Everything: Unlock Your Potential Today",
-      "link": null,
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ASAHO1265615171.mp3",
-      "pubDate": "Wed, 02 Dec 2026 04:00:00 -0000",
-      "description": "The One Habit That Changes Everything can be the key to transforming your life. In this motivational speech, we dive deep into a powerful habit that can unlock your true potential and set you on the path to success. Are you ready to discover the secret that successful people use to achieve their dre",
-      "duration": "628"
-    },
-    {
       "show": "Self Help, Spirituality & Healing for Today's World",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/fa/1d/03/fa1d0317-bc32-08b0-dedf-938847caa4da/mza_11017127119240392101.jpg/600x600bb.jpg",
       "title": "This made me cry... 🥹 The power of words: never underestimate the impact you have on others 💗",
@@ -342,6 +342,16 @@
       "duration": "01:50:02"
     },
     {
+      "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
+      "title": "#732: What If All the Work You've Done on Yourself Isn't Working? How to Trust Your Personal Growth",
+      "link": "https://fromtheinsideout.libsyn.com/732-what-if-all-the-work-youve-done-on-yourself-isnt-working-how-to-trust-your-personal-growth",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/fromtheinsideout/732_How_to_Know_Youve_Grown.mp3?dest-id=105943",
+      "pubDate": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "description": "What if all the work you've done on yourself isn't actually sticking? If one hard day has you wondering whether you're back at square one, this episode is for you. I'm talking about regression anxiety, the fear of becoming who you used to be, and how to trust that the growth you've made is real.\n In",
+      "duration": "25:09"
+    },
+    {
       "show": "UnF*ck Your Brain: Feminist Self-Help for Everyone",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/27/4a/cd/274acdb2-dd62-b352-c5ec-8bf0eb47e805/mza_11642456530252488083.jpg/600x600bb.jpg",
       "title": "549. How to Let It Be Easy",
@@ -380,16 +390,6 @@
       "pubDate": "Tue, 01 Dec 2026 04:00:00 -0000",
       "description": "We examine a few everyday choices that actually shape who you are.\n\nImagine two students sit down at a piano. One watches a hundred tutorials, the other practises a single scale. Only one of them will ever play a song.\n\nOur culture that sells the tutorial and calls it transformation yet change has n",
       "duration": "1922"
-    },
-    {
-      "show": "Motivational Speech",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/a9/18/c6a91876-cb46-8f38-ff1a-744cb6c41fc1/mza_14661797773983641062.jpeg/600x600bb.jpg",
-      "title": "THE NEW YOU 2026: Transform Your Life with This Motivational Speech",
-      "link": null,
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ASAHO7952500419.mp3",
-      "pubDate": "Tue, 01 Dec 2026 04:00:00 -0000",
-      "description": "THE NEW YOU 2026 is here to inspire you! This motivational speech delves into the transformative power of self-improvement, offering practical strategies to help you become the best version of yourself. Whether you’re looking to revamp your mindset, set new goals, or find the motivation to push thro",
-      "duration": "650"
     },
     {
       "show": "I Am Enough: Mastering Self Love Podcast",
@@ -440,6 +440,16 @@
       "pubDate": "Mon, 30 Nov 2026 11:00:00 -0000",
       "description": "Anthropic recently went public. A lot of coverage focused on the business elements of this event. But there’s a deeper issue that’s not being discussed enough. In this episode, Cal elaborates on his recent NYT op-ed about this overlooked concern.\nMore from Cal\n\nDownload Cal’s FREE guide to cultivati",
       "duration": "5165"
+    },
+    {
+      "show": "AI for Working Moms - AI Tips, Mom Productivity, Work-Life Harmony, Working Mom Burnout",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a7/1d/d6/a71dd6ba-59d9-e989-0de6-38936059027d/mza_4228160071727205284.png/600x600bb.jpg",
+      "title": "78 | Is AI Really Drinking All the Water?",
+      "link": "https://aiforworkingmoms.captivate.fm",
+      "audioUrl": "https://op3.dev/e/episodes.captivate.fm/episode/846a788b-20f7-4b3d-8000-4e0cdb916f6e.mp3",
+      "pubDate": "Mon, 30 Nov 2026 06:00:00 -0500",
+      "description": "You've seen the post: every AI email pours a bottle of water down the drain. Lakesha opens Season 6, The Real Cost of AI, by tracing that number to its source, comparing it with what the AI companies report, and showing why both figures can be true at once. You'll leave with three questions that wor",
+      "duration": "10:29"
     },
     {
       "show": "The Organized Coach - Productivity, Business Systems, Time Management, ADHD, Routines, Life Coach, Entrepreneur",
@@ -652,16 +662,6 @@
       "duration": "4051"
     },
     {
-      "show": "Self Improvement Daily",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d0/5c/3e/d05c3e9c-e9a2-69fc-fe68-c3a5f82a71b5/mza_2923601034777639366.jpg/600x600bb.jpg",
-      "title": " I Had A Short Lapse In Perspective",
-      "link": "https://podcasters.spotify.com/pod/show/self-improvement-daily/episodes/I-Had-A-Short-Lapse-In-Perspective-e3t23hd",
-      "audioUrl": "https://anchor.fm/s/471bee4/podcast/play/130141165/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F437672377-44100-2-451f2f02e757a.m4a",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "description": "Delay making a judgment on something until you feel like you're confident enough about understanding the situation, details, and context around it.\nWas this helpful? If so then you need to check out the 7 Fundamentals Of Self Improvement which features short summaries of the most popular and impactf",
-      "duration": "00:03:25"
-    },
-    {
       "show": "A Changed Mind | Mindset That Matters",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/c0/4a/9d/c04a9dd1-eeda-2e35-1aac-34461f738ea7/mza_17966210569365645826.jpeg/600x600bb.jpg",
       "title": "299 How to Compress 10 Years of Personal Growth Into 30 Days (My 2027 Framework)",
@@ -750,6 +750,16 @@
       "pubDate": "Wed, 25 Nov 2026 06:00:00 +0000",
       "description": "How do you want to feel? One of the central tenets of this podcast is that your experience of life is shaped by your beliefs. As a result, how you show up and experience life is more malleable than you might think. So, if you're ready to start intentionally enjoying your life the way you want to, yo",
       "duration": "16:40"
+    },
+    {
+      "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
+      "title": "#731: Being New at Something When You Don't Feel Confident About It Yet",
+      "link": "https://fromtheinsideout.libsyn.com/731-being-new-at-something-when-you-dont-feel-confident-about-it-yet",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/fromtheinsideout/731__Being_New_at_Something_When_You_Dont_Feel_Confident_About_It_Yet.mp3?dest-id=105943",
+      "pubDate": "Tue, 24 Nov 2026 20:41:55 +0000",
+      "description": "What have you been putting off until you feel more confident? Maybe it's speaking up in a meeting, sharing your work, or walking into a room where you'll be the beginner. In this episode, I share what starting adult hockey taught me about doing something before I felt ready. You'll learn how to name",
+      "duration": "30:09"
     },
     {
       "show": "The One You Feed | Personal Growth, Emotional Resilience & Purpose",
@@ -842,16 +852,6 @@
       "duration": "15:00"
     },
     {
-      "show": "Growth Mindset Psychology: The Science of Self-Improvement",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/cb/2b/55cb2b32-1d7e-8231-1a09-b8bcac6a90e2/mza_11101309328025720899.png/600x600bb.jpg",
-      "title": "The Psychology of Fomo and the Joy of Missing Out",
-      "link": null,
-      "audioUrl": "https://mgln.ai/e/35/pfx.vpixl.com/k7b9t/op3.dev/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR2265543825.mp3",
-      "pubDate": "Tue, 24 Nov 2026 04:00:00 -0000",
-      "description": "Somewhere on a hillside twenty thousand years ago, a human watched a fire he wasn't invited to and concluded, quite reasonably, that he was doomed. His descendants now do the same thing from the sofa.\n\nEvolution, it turns out, built a brain for survival rather than contentment, and then handed it a ",
-      "duration": "1788"
-    },
-    {
       "show": "High Performance Mindset | Learn from World-Class Leaders, Consultants, Athletes & Coaches about Mindset",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/c8/1b/9dc81bf6-c958-a503-642e-950a2d6085e6/mza_2206550083010762291.png/600x600bb.jpg",
       "title": "797: Clarity Is Your Competitive Advantage with David Holloway, Former NFL Player, Keynote Speaker, & High-Performance Coach",
@@ -900,6 +900,16 @@
       "pubDate": "Mon, 23 Nov 2026 05:00:00 -0600",
       "description": "Have you ever looked at an organizing class and thought, “That sounds good. But is that what I need?” Especially if you’ve bought something before and barely opened it, it makes sense to pause and ask what would actually help.\nIn this episode, I’ll walk you through four steps to choose the support y",
       "duration": "1661"
+    },
+    {
+      "show": "AI for Working Moms - AI Tips, Mom Productivity, Work-Life Harmony, Working Mom Burnout",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a7/1d/d6/a71dd6ba-59d9-e989-0de6-38936059027d/mza_4228160071727205284.png/600x600bb.jpg",
+      "title": "77 | My AI Team, One Year In",
+      "link": "https://aiforworkingmoms.captivate.fm",
+      "audioUrl": "https://op3.dev/e/episodes.captivate.fm/episode/771250e6-3d85-4b30-84ca-112cf26b454a.mp3",
+      "pubDate": "Mon, 23 Nov 2026 06:00:00 -0500",
+      "description": "The view from one year in. A year ago, Lakesha fired herself from meal planning. Now she has a whole AI team. In the Season 5 finale, she does what any good boss does at year-end: reviews the whole team — who earned their place, who got fired, and the five AFTER lessons that kept it all safe. Plus t",
+      "duration": "10:54"
     },
     {
       "show": "The Science of Self | Personal Development Podcast",
@@ -1232,6 +1242,16 @@
       "duration": "27:08"
     },
     {
+      "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
+      "title": "#730: Why Your Stress Isn't Really Stress (And What It Actually Is)",
+      "link": "https://fromtheinsideout.libsyn.com/730-why-your-stress-isnt-really-stress-and-what-it-actually-is",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/fromtheinsideout/730__Why_Your_Stress_Isn_t_Really_Stress_And_What_It_Actually_Is.mp3?dest-id=105943",
+      "pubDate": "Tue, 17 Nov 2026 06:00:00 +0000",
+      "description": "Do you feel stressed all the time, even when nothing is actually wrong? Most of what we call stress isn't stress at all. It's doubt, fear, uncertainty, and a lack of faith that things will work out. In this episode, Trish Blackwell shows you how to tell real stress from the stress you're creating in",
+      "duration": "25:29"
+    },
+    {
       "show": "Eating Habits for Life",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/00/32/31/003231fa-32b5-cc18-1a44-013f2418d53c/mza_17591878325314441651.jpg/600x600bb.jpg",
       "title": "“I’m Not Ready Yet”: What This Really Means And Why It Isn’t True",
@@ -1260,6 +1280,16 @@
       "pubDate": "Mon, 16 Nov 2026 11:00:00 -0000",
       "description": "The theoretical capability of AI tools seems to be expanding rapidly. At the same time, however, their practical impact in the office has been uneven. Why? In this episode, Cal journeys through the history of the idea of “efficiency,” from the 1750s through today, exploring why this concept explains",
       "duration": "4350"
+    },
+    {
+      "show": "AI for Working Moms - AI Tips, Mom Productivity, Work-Life Harmony, Working Mom Burnout",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a7/1d/d6/a71dd6ba-59d9-e989-0de6-38936059027d/mza_4228160071727205284.png/600x600bb.jpg",
+      "title": "76 | AI Can’t Do This Part For You",
+      "link": "https://aiforworkingmoms.captivate.fm",
+      "audioUrl": "https://op3.dev/e/episodes.captivate.fm/episode/3678d026-df33-411f-a447-36b2447f26db.mp3",
+      "pubDate": "Mon, 16 Nov 2026 06:00:00 -0500",
+      "description": "After a whole season of what to hand off, this is the episode about what you never can. AI can draft the words of care — it can’t do the caring. It can’t sit with your child through a hard night, make the apology that costs you something, or be the one who shows up. In the season’s most personal epi",
+      "duration": "08:15"
     },
     {
       "show": "Unfuck Your Life by Laura Herde",
@@ -1452,6 +1482,16 @@
       "duration": "00:42:27"
     },
     {
+      "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
+      "title": "#729: When Other People Make You Feel Not Good Enough",
+      "link": "https://fromtheinsideout.libsyn.com/729-when-other-people-make-you-feel-not-good-enough",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/fromtheinsideout/729__When_Other_People_Make_You_Feel_Not_Good_Enough.mp3?dest-id=105943",
+      "pubDate": "Tue, 10 Nov 2026 06:00:00 +0000",
+      "description": "Ever feel confident—until you're around a certain person? Suddenly, you're questioning your appearance, your success, your parenting, or whether you're doing enough with your life.\n In this episode of The Confidence Podcast, we're unpacking how admiration turns into comparison—and how your brain can",
+      "duration": "26:13"
+    },
+    {
       "show": "Eating Habits for Life",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/00/32/31/003231fa-32b5-cc18-1a44-013f2418d53c/mza_17591878325314441651.jpg/600x600bb.jpg",
       "title": "\"I’ll Just Go Back to My Old Habits and Weight\": How This Time Will Be Different",
@@ -1482,16 +1522,6 @@
       "duration": "1206"
     },
     {
-      "show": "The 5 AM Miracle: Healthy Productivity for High Achievers",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/43/3a/a0433a6d-1d8f-cb48-ce0f-15c1936ff08f/mza_305409957166923872.jpeg/600x600bb.jpg",
-      "title": "What 2 Years of Sobriety Taught Me About Facing Life's Hardest Moments",
-      "link": "https://www.jeffsanders.com/634",
-      "audioUrl": "https://rss.art19.com/episodes/fc9ea6a0-f4e2-48b4-9cae-613ecf44f4d4.mp3?rss_browser=BAhJIg9yc3MtcGFyc2VyBjoGRVQ%3D--42d668516e215326a0c0e36404173d504b339a70",
-      "pubDate": "Mon, 09 Nov 2026 06:00:00 -0000",
-      "description": "Episode Summary\nI share how 2 years of sobriety has shaped me, focusing on how I now face life's most difficult challenges.\n.\nShow Notes Page\njeffsanders.com/634\n.\nLearn More About The 5 AM Miracle\nThe 5 AM Miracle Podcast\n.\nFree Productivity Resources\nTop 10 Productivity Tools eBook\n.\nThe 5 AM Mira",
-      "duration": "00:41:01"
-    },
-    {
       "show": "I'm Busy Being Awesome - Sustainable Productivity for ADHD",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/12/75/8b12756b-1bcd-447b-4b5b-51a4fe2b5310/mza_17104069565017579394.jpg/600x600bb.jpg",
       "title": "380: Too Many Choices? Try an ADHD Choice Container",
@@ -1500,6 +1530,16 @@
       "pubDate": "Mon, 09 Nov 2026 00:00:00 -0600",
       "description": "When your ADHD brain freezes up on a decision that's seemingly \"simple,\" more choices are rarely the fix. In this episode, I'm sharing the tool I use to build calmer, more regulated decision-making: a choice container. We'll walk through what it is and how to build one for you, whether you're naviga",
       "duration": "1980"
+    },
+    {
+      "show": "The 5 AM Miracle: Healthy Productivity for High Achievers",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/43/3a/a0433a6d-1d8f-cb48-ce0f-15c1936ff08f/mza_305409957166923872.jpeg/600x600bb.jpg",
+      "title": "What 2 Years of Sobriety Taught Me About Facing Life's Hardest Moments",
+      "link": "https://www.jeffsanders.com/634",
+      "audioUrl": "https://rss.art19.com/episodes/fc9ea6a0-f4e2-48b4-9cae-613ecf44f4d4.mp3?rss_browser=BAhJIg9yc3MtcGFyc2VyBjoGRVQ%3D--42d668516e215326a0c0e36404173d504b339a70",
+      "pubDate": "Mon, 09 Nov 2026 06:00:00 -0000",
+      "description": "Episode Summary\nI share how 2 years of sobriety has shaped me, focusing on how I now face life's most difficult challenges.\n.\nShow Notes Page\njeffsanders.com/634\n.\nLearn More About The 5 AM Miracle\nThe 5 AM Miracle Podcast\n.\nFree Productivity Resources\nTop 10 Productivity Tools eBook\n.\nThe 5 AM Mira",
+      "duration": "00:41:01"
     },
     {
       "show": "Beyond the To-Do List - Productivity for Work and Life",
@@ -1642,6 +1682,16 @@
       "duration": "14:45"
     },
     {
+      "show": "AI for Working Moms - AI Tips, Mom Productivity, Work-Life Harmony, Working Mom Burnout",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a7/1d/d6/a71dd6ba-59d9-e989-0de6-38936059027d/mza_4228160071727205284.png/600x600bb.jpg",
+      "title": "75 | The One Task I Take Back From My AI Every Sunday",
+      "link": "https://aiforworkingmoms.captivate.fm",
+      "audioUrl": "https://op3.dev/e/episodes.captivate.fm/episode/9f01a36e-043f-4de3-9a0f-ac1c3ff593b7.mp3",
+      "pubDate": "Mon, 02 Nov 2026 06:00:00 -0500",
+      "description": "You can get so good at delegating that you automate away the things that kept you grounded. After a season of handing tasks off, Lakesha shares the counterweight that keeps it all safe: every Sunday, she takes one task back from her AI — by hand, on purpose. Learn why not everything that can be auto",
+      "duration": "08:51"
+    },
+    {
       "show": "THE BEST DAY PODCAST, Encouragement, Intentional Living, Mindset, Calm, Joy, Motherhood",
       "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/46/85/bd/4685bd40-b5b3-ee66-8ca8-af3769ead78d/mza_15214294908140075757.png/600x600bb.jpg",
       "title": "Your November Intentional To-Do List: Less Pressure, More Peace",
@@ -1660,6 +1710,16 @@
       "pubDate": "Mon, 02 Nov 2026 00:00:00 -0800",
       "description": "Shoot Me A Quick Text & Introduce Yourself\nYour windshield is bigger than your rearview mirror for a reason. What's ahead of you deserves more of your attention than what's behind you. In this episode of Diligent Minds, we explore the importance of letting go of what you can't change, learning from ",
       "duration": "599"
+    },
+    {
+      "show": "The Confidence Podcast: Mindset Coaching and Tips to Overcome Self-Limiting Beliefs, Self-Doubt, Perfectionism, Overthinking,",
+      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/7a/b3/517ab3f8-02ae-1b51-c552-22174560bd3c/mza_4236100867172934633.png/600x600bb.jpg",
+      "title": "#728: How to Stop Overeating and Thinking About Food All the Time",
+      "link": "https://fromtheinsideout.libsyn.com/728-how-to-stop-overeating-and-thinking-about-food-all-the-time",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/fromtheinsideout/728__How_to_Stop_Overeating_and_Thinking_About_Food_All_the_Time.mp3?dest-id=105943",
+      "pubDate": "Mon, 02 Nov 2026 06:00:00 +0000",
+      "description": "Do you spend more time thinking about food than you want to admit? Replaying what you ate, bargaining about what you'll eat next, or promising yourself you'll have more control tomorrow?\n In this episode of The Confidence Podcast, we're exploring the feelings beneath emotional overeating and how to ",
+      "duration": "31:52"
     },
     {
       "show": "Beyond the To-Do List - Productivity for Work and Life",
@@ -1940,66 +2000,6 @@
       "pubDate": "Mon, 05 Oct 2026 10:00:00 -0400",
       "description": "Do you feel like you’re constantly looking for things in your house—even though you’ve already organized everything? The problem may not be that your house is disorganized. It may be that the systems you’re using just aren’t working for the way your brain naturally functions.\nIn this episode, we’re ",
       "duration": "1262"
-    },
-    {
-      "show": "I Am Enough: Mastering Self Love Podcast",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/26/45/222645f2-7747-2b21-4a4b-53425b78191c/mza_6924816468613783401.jpg/600x600bb.jpg",
-      "title": "Taking Back the Pen ",
-      "link": "https://podcasters.spotify.com/pod/show/iamenoughmsl/episodes/Taking-Back-the-Pen-e3pm32f",
-      "audioUrl": "https://anchor.fm/s/9fed6be8/podcast/play/126601743/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F433051292-44100-2-d4b800e0885db.m4a",
-      "pubDate": "Thu, 01 Oct 2026 03:13:32 GMT",
-      "description": "What if the life you're living isn't completely yours? In this episode of I Am Enough: Mastering Self Love, Charity B. explores what it means to reclaim authorship of your life and stop letting other people's expectations, opinions, labels, and past experiences define who you become. Learn how to br",
-      "duration": "00:28:59"
-    },
-    {
-      "show": "The 5 AM Miracle: Healthy Productivity for High Achievers",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/43/3a/a0433a6d-1d8f-cb48-ce0f-15c1936ff08f/mza_305409957166923872.jpeg/600x600bb.jpg",
-      "title": "You Can Do More Than You Think You Can: A Lesson in Confidence and Perseverance",
-      "link": "https://www.jeffsanders.com/632",
-      "audioUrl": "https://rss.art19.com/episodes/49f4603b-311d-4634-8964-4157f5b30987.mp3?rss_browser=BAhJIg9yc3MtcGFyc2VyBjoGRVQ%3D--42d668516e215326a0c0e36404173d504b339a70",
-      "pubDate": "Mon, 28 Sep 2026 05:00:00 -0000",
-      "description": "Episode Summary\nI discuss a powerful personal mantra that promises you are stronger than you think you are, and you can do more than you think you can.\n.\nShow Notes Page\njeffsanders.com/632\n.\nLearn More About The 5 AM Miracle\nThe 5 AM Miracle Podcast\n.\nFree Productivity Resources\nTop 10 Productivity",
-      "duration": "00:32:37"
-    },
-    {
-      "show": "Navy SEAL Mindset",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/b1/d6/fdb1d612-7d87-e7e2-0314-674336ffca2d/mza_10198943709402544495.jpg/600x600bb.jpg",
-      "title": "Cut What Holds You Back",
-      "link": null,
-      "audioUrl": "https://www.buzzsprout.com/2205603/episodes/19855985-cut-what-holds-you-back.mp3",
-      "pubDate": "Wed, 23 Sep 2026 14:00:00 -1000",
-      "description": "What if quitting isn’t a weakness — but a necessary part of moving forward?\nIn this episode of Navy SEAL Mindset, William Branum explores the idea of evolving through subtraction: identifying the habits, relationships, commitments, and even business ideas that are slowing you down and having the cou",
-      "duration": "960"
-    },
-    {
-      "show": "Self Help, Spirituality & Healing for Today's World",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/fa/1d/03/fa1d0317-bc32-08b0-dedf-938847caa4da/mza_11017127119240392101.jpg/600x600bb.jpg",
-      "title": "If you do this, you WILL change your life 👏",
-      "link": "https://audioboom.com/posts/8949787",
-      "audioUrl": "https://audioboom.com/posts/8949787.mp3?modified=1788822595&sid=3632480&source=rss",
-      "pubDate": "Sun, 13 Sep 2026 10:00:00 +0000",
-      "description": "In this episode, I follow-on from the topic of my last post (link below) about how to stay on the right \"channel\". From there I posit that you can change your life through thought alone! No, no... this is NOT \"woo-woo\", it's actually how we're wired! 🤯  Read more here: https://naturalhealer.com.au/",
-      "duration": "366"
-    },
-    {
-      "show": "Grow Yourself: Personal Development School of Growth",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/e8/f5/2c/e8f52c63-abc2-9db7-07ae-cafc124e11e1/mza_15391310977773510305.jpg/600x600bb.jpg",
-      "title": "BUILDING VERSION ONE...OF YOU!",
-      "link": "https://podcasters.spotify.com/pod/show/kevin-mcnulty/episodes/BUILDING-VERSION-ONE---OF-YOU-e3oc0me",
-      "audioUrl": "https://anchor.fm/s/695c954/podcast/play/125223054/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-4%2Fd1c1402a-34fe-9cdf-317c-8a92d968fdf9.mp3",
-      "pubDate": "Fri, 04 Sep 2026 23:03:23 GMT",
-      "description": "Dr. Colby Jubenville on why you can't build version two of yourself until you build version one. MTSU professor, TEDx speaker, and author breaks down his talent development framework, why distraction is the real enemy, and how adversity becomes your greatest competitive advantage.\nKevin sits down wi",
-      "duration": "01:40:09"
-    },
-    {
-      "show": "Navy SEAL Mindset",
-      "showArt": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/b1/d6/fdb1d612-7d87-e7e2-0314-674336ffca2d/mza_10198943709402544495.jpg/600x600bb.jpg",
-      "title": "Reviving the Navy SEAL Mindset: Overcoming Promises and Challenges",
-      "link": null,
-      "audioUrl": "https://www.buzzsprout.com/2205603/episodes/19749695-reviving-the-navy-seal-mindset-overcoming-promises-and-challenges.mp3",
-      "pubDate": "Thu, 03 Sep 2026 06:00:00 -1000",
-      "description": "I’m Back: Recommitting to the Navy SEAL Mindset, Leadership, and Season Two\nI’m William Brandham, former Navy SEAL and sniper instructor with 26 years of service, and I’m back after about 51 weeks away—upset with myself for breaking my promise to publish weekly and recommitting to one podcast a week",
-      "duration": "1043"
     }
   ]
 }
