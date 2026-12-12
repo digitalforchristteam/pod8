@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-12T00:13:37.223Z",
+  "updatedAt": "2026-12-12T22:56:25.572Z",
   "videos": [
     {
-      "videoId": "Kg7ui-2KbTE",
-      "title": "¿Con quién hablas cuando todo sale mal? #emprendedor #mindset #negocios",
-      "channelTitle": "Pablo Vallarino",
-      "channelId": "UCZTnmFIis45BrsADjgXN2OA",
-      "publishedAt": "2026-12-11T22:42:58Z",
-      "description": "Desde afuera, tu negocio anda bien: tenés clientes, pagás sueldos, el local está abierto. Pero vos sabés que hay un número que ...",
-      "thumbnail": "https://i.ytimg.com/vi/Kg7ui-2KbTE/hqdefault.jpg",
+      "videoId": "PLycev4NqTc",
+      "title": "Why you should be using these 8 AI plugins today #ai #tips #productivity",
+      "channelTitle": "Will Francis",
+      "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
+      "publishedAt": "2026-12-12T22:09:44Z",
+      "description": "Enhance your content creation with 8 essential plugins for ChatGPT and Claude. Learn how to streamline your digital workflow.",
+      "thumbnail": "https://i.ytimg.com/vi/PLycev4NqTc/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 137,
-      "viewCount": 588,
-      "viewCountDisplay": "588",
-      "subscriberCountDisplay": "17.0K"
+      "durationSeconds": 176,
+      "viewCount": 352,
+      "viewCountDisplay": "352",
+      "subscriberCountDisplay": "41.9K"
     }
   ],
   "trending": {
     "topViewed": [
       {
-        "videoId": "Kg7ui-2KbTE",
-        "title": "¿Con quién hablas cuando todo sale mal? #emprendedor #mindset #negocios",
-        "channelTitle": "Pablo Vallarino",
-        "channelId": "UCZTnmFIis45BrsADjgXN2OA",
-        "publishedAt": "2026-12-11T22:42:58Z",
-        "description": "Desde afuera, tu negocio anda bien: tenés clientes, pagás sueldos, el local está abierto. Pero vos sabés que hay un número que ...",
-        "thumbnail": "https://i.ytimg.com/vi/Kg7ui-2KbTE/hqdefault.jpg",
+        "videoId": "PLycev4NqTc",
+        "title": "Why you should be using these 8 AI plugins today #ai #tips #productivity",
+        "channelTitle": "Will Francis",
+        "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
+        "publishedAt": "2026-12-12T22:09:44Z",
+        "description": "Enhance your content creation with 8 essential plugins for ChatGPT and Claude. Learn how to streamline your digital workflow.",
+        "thumbnail": "https://i.ytimg.com/vi/PLycev4NqTc/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 137,
-        "viewCount": 588,
-        "viewCountDisplay": "588",
-        "subscriberCountDisplay": "17.0K"
+        "durationSeconds": 176,
+        "viewCount": 352,
+        "viewCountDisplay": "352",
+        "subscriberCountDisplay": "41.9K"
       }
     ],
     "topChannels": [
       {
-        "channelId": "UCZTnmFIis45BrsADjgXN2OA",
-        "channelTitle": "Pablo Vallarino",
-        "subscriberCount": 17000,
-        "subscriberCountDisplay": "17.0K",
+        "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
+        "channelTitle": "Will Francis",
+        "subscriberCount": 41900,
+        "subscriberCountDisplay": "41.9K",
         "videosInFeed": 1
       }
     ]
