@@ -1,79 +1,44 @@
 {
-  "updatedAt": "2026-12-10T23:46:39.882Z",
+  "updatedAt": "2026-12-12T00:13:37.223Z",
   "videos": [
     {
-      "videoId": "ApCJha14NiU",
-      "title": "Descubra agora sua vantagem competitiva oculta 💎 #carreira #desenvolvimento",
-      "channelTitle": "Ana Gusmão",
-      "channelId": "UC0QOTD9WHsnLC6Yz6XPW1BA",
-      "publishedAt": "2026-12-10T21:15:02Z",
-      "description": "Entenda o que é sua vantagem injusta e como ela molda seus resultados. Aprenda a reconhecer seus diferenciais únicos na vida ...",
-      "thumbnail": "https://i.ytimg.com/vi/ApCJha14NiU/hqdefault.jpg",
+      "videoId": "Kg7ui-2KbTE",
+      "title": "¿Con quién hablas cuando todo sale mal? #emprendedor #mindset #negocios",
+      "channelTitle": "Pablo Vallarino",
+      "channelId": "UCZTnmFIis45BrsADjgXN2OA",
+      "publishedAt": "2026-12-11T22:42:58Z",
+      "description": "Desde afuera, tu negocio anda bien: tenés clientes, pagás sueldos, el local está abierto. Pero vos sabés que hay un número que ...",
+      "thumbnail": "https://i.ytimg.com/vi/Kg7ui-2KbTE/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 175,
-      "viewCount": 33,
-      "viewCountDisplay": "33",
-      "subscriberCountDisplay": "30.4K"
-    },
-    {
-      "videoId": "1hE4Hk9ubYQ",
-      "title": "Why this crab bucket never needs a lid 🦀 #shorts #crabmentality #selfimprovement",
-      "channelTitle": "Moral Minute",
-      "channelId": "UCPoruv4lpSEPFJQQE4iuCGQ",
-      "publishedAt": "2026-12-10T21:14:05Z",
-      "description": "An old fisherman never puts a lid on his crab bucket. When a boy asks why, he smiles and points inside: every time one crab ...",
-      "thumbnail": "https://i.ytimg.com/vi/1hE4Hk9ubYQ/hqdefault.jpg",
-      "liveBroadcastContent": "none",
-      "durationSeconds": 111,
-      "viewCount": 620,
-      "viewCountDisplay": "620",
-      "subscriberCountDisplay": "2.7K"
+      "durationSeconds": 137,
+      "viewCount": 588,
+      "viewCountDisplay": "588",
+      "subscriberCountDisplay": "17.0K"
     }
   ],
   "trending": {
     "topViewed": [
       {
-        "videoId": "1hE4Hk9ubYQ",
-        "title": "Why this crab bucket never needs a lid 🦀 #shorts #crabmentality #selfimprovement",
-        "channelTitle": "Moral Minute",
-        "channelId": "UCPoruv4lpSEPFJQQE4iuCGQ",
-        "publishedAt": "2026-12-10T21:14:05Z",
-        "description": "An old fisherman never puts a lid on his crab bucket. When a boy asks why, he smiles and points inside: every time one crab ...",
-        "thumbnail": "https://i.ytimg.com/vi/1hE4Hk9ubYQ/hqdefault.jpg",
+        "videoId": "Kg7ui-2KbTE",
+        "title": "¿Con quién hablas cuando todo sale mal? #emprendedor #mindset #negocios",
+        "channelTitle": "Pablo Vallarino",
+        "channelId": "UCZTnmFIis45BrsADjgXN2OA",
+        "publishedAt": "2026-12-11T22:42:58Z",
+        "description": "Desde afuera, tu negocio anda bien: tenés clientes, pagás sueldos, el local está abierto. Pero vos sabés que hay un número que ...",
+        "thumbnail": "https://i.ytimg.com/vi/Kg7ui-2KbTE/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 111,
-        "viewCount": 620,
-        "viewCountDisplay": "620",
-        "subscriberCountDisplay": "2.7K"
-      },
-      {
-        "videoId": "ApCJha14NiU",
-        "title": "Descubra agora sua vantagem competitiva oculta 💎 #carreira #desenvolvimento",
-        "channelTitle": "Ana Gusmão",
-        "channelId": "UC0QOTD9WHsnLC6Yz6XPW1BA",
-        "publishedAt": "2026-12-10T21:15:02Z",
-        "description": "Entenda o que é sua vantagem injusta e como ela molda seus resultados. Aprenda a reconhecer seus diferenciais únicos na vida ...",
-        "thumbnail": "https://i.ytimg.com/vi/ApCJha14NiU/hqdefault.jpg",
-        "liveBroadcastContent": "none",
-        "durationSeconds": 175,
-        "viewCount": 33,
-        "viewCountDisplay": "33",
-        "subscriberCountDisplay": "30.4K"
+        "durationSeconds": 137,
+        "viewCount": 588,
+        "viewCountDisplay": "588",
+        "subscriberCountDisplay": "17.0K"
       }
     ],
     "topChannels": [
       {
-        "channelId": "UC0QOTD9WHsnLC6Yz6XPW1BA",
-        "channelTitle": "Ana Gusmão",
-        "subscriberCount": 30400,
-        "subscriberCountDisplay": "30.4K",
-        "videosInFeed": 1
-      },
-      {
-        "channelId": "UCPoruv4lpSEPFJQQE4iuCGQ",
-        "channelTitle": "Moral Minute",
-        "subscriberCount": 2660,
-        "subscriberCountDisplay": "2.7K",
+        "channelId": "UCZTnmFIis45BrsADjgXN2OA",
+        "channelTitle": "Pablo Vallarino",
+        "subscriberCount": 17000,
+        "subscriberCountDisplay": "17.0K",
         "videosInFeed": 1
       }
     ]
