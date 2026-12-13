@@ -1,44 +1,79 @@
 {
-  "updatedAt": "2026-12-12T22:56:25.572Z",
+  "updatedAt": "2026-12-13T22:39:13.353Z",
   "videos": [
     {
-      "videoId": "PLycev4NqTc",
-      "title": "Why you should be using these 8 AI plugins today #ai #tips #productivity",
-      "channelTitle": "Will Francis",
-      "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
-      "publishedAt": "2026-12-12T22:09:44Z",
-      "description": "Enhance your content creation with 8 essential plugins for ChatGPT and Claude. Learn how to streamline your digital workflow.",
-      "thumbnail": "https://i.ytimg.com/vi/PLycev4NqTc/hqdefault.jpg",
+      "videoId": "mJpJxwIRzlw",
+      "title": "Realistic 2027 goal setting (and why it&#39;s starting now)",
+      "channelTitle": "Kristianna",
+      "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
+      "publishedAt": "2026-12-13T21:14:54Z",
+      "description": "Hey, I'm Kristianna I make chatty lifestyle videos about life in my 30s, books, beauty, hair, Philly, and whatever else I'm into at ...",
+      "thumbnail": "https://i.ytimg.com/vi/mJpJxwIRzlw/hqdefault.jpg",
       "liveBroadcastContent": "none",
-      "durationSeconds": 176,
-      "viewCount": 352,
-      "viewCountDisplay": "352",
-      "subscriberCountDisplay": "41.9K"
+      "durationSeconds": 2041,
+      "viewCount": 2,
+      "viewCountDisplay": "2",
+      "subscriberCountDisplay": "11.2K"
+    },
+    {
+      "videoId": "IQwLfWyTxPc",
+      "title": "Goal Setting Sucks. Here&#39;s Why Yours Keep Failing",
+      "channelTitle": "MorningCoach",
+      "channelId": "UCBieDycFNxFmCGVWwwdCexw",
+      "publishedAt": "2026-12-13T20:44:55Z",
+      "description": "Goal setting sucks. You never thought you'd hear that from MorningCoach®. Every year people set the same goals, and decades ...",
+      "thumbnail": "https://i.ytimg.com/vi/IQwLfWyTxPc/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "durationSeconds": 381,
+      "viewCount": 12,
+      "viewCountDisplay": "12",
+      "subscriberCountDisplay": "30.6K"
     }
   ],
   "trending": {
     "topViewed": [
       {
-        "videoId": "PLycev4NqTc",
-        "title": "Why you should be using these 8 AI plugins today #ai #tips #productivity",
-        "channelTitle": "Will Francis",
-        "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
-        "publishedAt": "2026-12-12T22:09:44Z",
-        "description": "Enhance your content creation with 8 essential plugins for ChatGPT and Claude. Learn how to streamline your digital workflow.",
-        "thumbnail": "https://i.ytimg.com/vi/PLycev4NqTc/hqdefault.jpg",
+        "videoId": "IQwLfWyTxPc",
+        "title": "Goal Setting Sucks. Here&#39;s Why Yours Keep Failing",
+        "channelTitle": "MorningCoach",
+        "channelId": "UCBieDycFNxFmCGVWwwdCexw",
+        "publishedAt": "2026-12-13T20:44:55Z",
+        "description": "Goal setting sucks. You never thought you'd hear that from MorningCoach®. Every year people set the same goals, and decades ...",
+        "thumbnail": "https://i.ytimg.com/vi/IQwLfWyTxPc/hqdefault.jpg",
         "liveBroadcastContent": "none",
-        "durationSeconds": 176,
-        "viewCount": 352,
-        "viewCountDisplay": "352",
-        "subscriberCountDisplay": "41.9K"
+        "durationSeconds": 381,
+        "viewCount": 12,
+        "viewCountDisplay": "12",
+        "subscriberCountDisplay": "30.6K"
+      },
+      {
+        "videoId": "mJpJxwIRzlw",
+        "title": "Realistic 2027 goal setting (and why it&#39;s starting now)",
+        "channelTitle": "Kristianna",
+        "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
+        "publishedAt": "2026-12-13T21:14:54Z",
+        "description": "Hey, I'm Kristianna I make chatty lifestyle videos about life in my 30s, books, beauty, hair, Philly, and whatever else I'm into at ...",
+        "thumbnail": "https://i.ytimg.com/vi/mJpJxwIRzlw/hqdefault.jpg",
+        "liveBroadcastContent": "none",
+        "durationSeconds": 2041,
+        "viewCount": 2,
+        "viewCountDisplay": "2",
+        "subscriberCountDisplay": "11.2K"
       }
     ],
     "topChannels": [
       {
-        "channelId": "UCkPZZakcxSgc-Jg1xBCum3A",
-        "channelTitle": "Will Francis",
-        "subscriberCount": 41900,
-        "subscriberCountDisplay": "41.9K",
+        "channelId": "UCBieDycFNxFmCGVWwwdCexw",
+        "channelTitle": "MorningCoach",
+        "subscriberCount": 30600,
+        "subscriberCountDisplay": "30.6K",
+        "videosInFeed": 1
+      },
+      {
+        "channelId": "UCPkkCeDq6rhUWnABG7ReHhQ",
+        "channelTitle": "Kristianna",
+        "subscriberCount": 11200,
+        "subscriberCountDisplay": "11.2K",
         "videosInFeed": 1
       }
     ]
