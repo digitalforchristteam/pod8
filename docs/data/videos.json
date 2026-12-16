@@ -1,8 +1,46 @@
 {
-  "updatedAt": "2026-12-15T03:15:54.157Z",
-  "videos": [],
+  "updatedAt": "2026-12-16T02:49:40.086Z",
+  "videos": [
+    {
+      "videoId": "kdoExLJ0vNE",
+      "title": "सिर्फ आदत मत बदलिए, अपनी Identity बदलिए! | Identity-Based Habits 🚀 #Shorts #viralvideo",
+      "channelTitle": "Dilip Patil – Life Lessons",
+      "channelId": "UCAqCNE6djyuAnCf04Q0V86w",
+      "publishedAt": "2026-12-16T01:30:04Z",
+      "description": "सिर्फ आदत मत बदलिए, अपनी Identity बदलिए! | Identity-Based Habits #Shorts क्या आप अच्छी ...",
+      "thumbnail": "https://i.ytimg.com/vi/kdoExLJ0vNE/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "durationSeconds": 109,
+      "viewCount": 0,
+      "viewCountDisplay": "0",
+      "subscriberCountDisplay": "1.4K"
+    }
+  ],
   "trending": {
-    "topViewed": [],
-    "topChannels": []
+    "topViewed": [
+      {
+        "videoId": "kdoExLJ0vNE",
+        "title": "सिर्फ आदत मत बदलिए, अपनी Identity बदलिए! | Identity-Based Habits 🚀 #Shorts #viralvideo",
+        "channelTitle": "Dilip Patil – Life Lessons",
+        "channelId": "UCAqCNE6djyuAnCf04Q0V86w",
+        "publishedAt": "2026-12-16T01:30:04Z",
+        "description": "सिर्फ आदत मत बदलिए, अपनी Identity बदलिए! | Identity-Based Habits #Shorts क्या आप अच्छी ...",
+        "thumbnail": "https://i.ytimg.com/vi/kdoExLJ0vNE/hqdefault.jpg",
+        "liveBroadcastContent": "none",
+        "durationSeconds": 109,
+        "viewCount": 0,
+        "viewCountDisplay": "0",
+        "subscriberCountDisplay": "1.4K"
+      }
+    ],
+    "topChannels": [
+      {
+        "channelId": "UCAqCNE6djyuAnCf04Q0V86w",
+        "channelTitle": "Dilip Patil – Life Lessons",
+        "subscriberCount": 1360,
+        "subscriberCountDisplay": "1.4K",
+        "videosInFeed": 1
+      }
+    ]
   }
 }
