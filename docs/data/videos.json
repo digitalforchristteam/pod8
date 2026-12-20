@@ -1,8 +1,81 @@
 {
-  "updatedAt": "2026-12-19T12:58:10.271Z",
-  "videos": [],
+  "updatedAt": "2026-12-20T13:04:10.381Z",
+  "videos": [
+    {
+      "videoId": "Mq2QB3FSVI0",
+      "title": "You Have Clarity, But No Direction! 🧠🔥 | The Real Secret to Success #Shorts",
+      "channelTitle": "Readers Books Club",
+      "channelId": "UCgI26KNITusiGOFL6MLz_8Q",
+      "publishedAt": "2026-12-20T12:30:32Z",
+      "description": "YOU HAVE CLARITY, BUT DO YOU REALLY UNDERSTAND YOUR GOALS? Har kisi ko pata hai ki woh life mein kya ...",
+      "thumbnail": "https://i.ytimg.com/vi/Mq2QB3FSVI0/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "durationSeconds": 112,
+      "viewCount": 271,
+      "viewCountDisplay": "271",
+      "subscriberCountDisplay": "3.4M"
+    },
+    {
+      "videoId": "fA_SXmjoz6k",
+      "title": "#ShaistaLodhi Talks About Confidence, Career And Personal Growth | NA3Y",
+      "channelTitle": "Rewind with Samina Peerzada",
+      "channelId": "UCUaMr-EV-bsL5nK8o0JvBwQ",
+      "publishedAt": "2026-12-20T12:00:34Z",
+      "description": "Shaista Lodhi is a renowned Pakistani television host, doctor and entrepreneur who has built a multifaceted career in media and ...",
+      "thumbnail": "https://i.ytimg.com/vi/fA_SXmjoz6k/hqdefault.jpg",
+      "liveBroadcastContent": "none",
+      "durationSeconds": 92,
+      "viewCount": 4,
+      "viewCountDisplay": "4",
+      "subscriberCountDisplay": "832.0K"
+    }
+  ],
   "trending": {
-    "topViewed": [],
-    "topChannels": []
+    "topViewed": [
+      {
+        "videoId": "Mq2QB3FSVI0",
+        "title": "You Have Clarity, But No Direction! 🧠🔥 | The Real Secret to Success #Shorts",
+        "channelTitle": "Readers Books Club",
+        "channelId": "UCgI26KNITusiGOFL6MLz_8Q",
+        "publishedAt": "2026-12-20T12:30:32Z",
+        "description": "YOU HAVE CLARITY, BUT DO YOU REALLY UNDERSTAND YOUR GOALS? Har kisi ko pata hai ki woh life mein kya ...",
+        "thumbnail": "https://i.ytimg.com/vi/Mq2QB3FSVI0/hqdefault.jpg",
+        "liveBroadcastContent": "none",
+        "durationSeconds": 112,
+        "viewCount": 271,
+        "viewCountDisplay": "271",
+        "subscriberCountDisplay": "3.4M"
+      },
+      {
+        "videoId": "fA_SXmjoz6k",
+        "title": "#ShaistaLodhi Talks About Confidence, Career And Personal Growth | NA3Y",
+        "channelTitle": "Rewind with Samina Peerzada",
+        "channelId": "UCUaMr-EV-bsL5nK8o0JvBwQ",
+        "publishedAt": "2026-12-20T12:00:34Z",
+        "description": "Shaista Lodhi is a renowned Pakistani television host, doctor and entrepreneur who has built a multifaceted career in media and ...",
+        "thumbnail": "https://i.ytimg.com/vi/fA_SXmjoz6k/hqdefault.jpg",
+        "liveBroadcastContent": "none",
+        "durationSeconds": 92,
+        "viewCount": 4,
+        "viewCountDisplay": "4",
+        "subscriberCountDisplay": "832.0K"
+      }
+    ],
+    "topChannels": [
+      {
+        "channelId": "UCgI26KNITusiGOFL6MLz_8Q",
+        "channelTitle": "Readers Books Club",
+        "subscriberCount": 3370000,
+        "subscriberCountDisplay": "3.4M",
+        "videosInFeed": 1
+      },
+      {
+        "channelId": "UCUaMr-EV-bsL5nK8o0JvBwQ",
+        "channelTitle": "Rewind with Samina Peerzada",
+        "subscriberCount": 832000,
+        "subscriberCountDisplay": "832.0K",
+        "videosInFeed": 1
+      }
+    ]
   }
 }
